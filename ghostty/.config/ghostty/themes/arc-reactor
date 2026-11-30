@@ -1,0 +1,27 @@
+# Arc Reactor — a darker, cooler take on Cyberdream.
+# Inspiration: https://github.com/scottmckendry/cyberdream.nvim
+# Ink-black glass, frost-white text, cyan cursor, and steel-blue selections.
+background = #05090d
+foreground = #d9e7ef
+cursor-color = #5ef1ff
+cursor-text = #05090d
+selection-background = #174454
+selection-foreground = #effcff
+split-divider-color = #244b5a
+
+palette = 0=#101820
+palette = 1=#ff6e78
+palette = 2=#72e6ad
+palette = 3=#e8c879
+palette = 4=#69aaff
+palette = 5=#b39dff
+palette = 6=#5ef1ff
+palette = 7=#c6d6e1
+palette = 8=#637b8b
+palette = 9=#ff9299
+palette = 10=#9af2c5
+palette = 11=#f3dda0
+palette = 12=#9ac7ff
+palette = 13=#cfbfff
+palette = 14=#a3f8ff
+palette = 15=#effcff

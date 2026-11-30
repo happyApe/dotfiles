@@ -1,34 +1,50 @@
-# ghostty config
-#
-config-file = themes/rosepine
+# Carbonfox — charcoal black with vibrant blue, violet, and pink accents.
+theme = Carbonfox
 window-save-state = always
-background = #000000
-background-opacity = 0.92
-background-blur-radius = 42
-theme = Dark Pastel
+background-opacity = 0.80
+background-blur = 30
+window-theme = dark
 
-# font-family = JetBrainsMonoNL Nerd Font 
+# font-family = JetBrainsMonoNL Nerd Font
 font-family = Hack Nerd Font
 font-size = 16
 font-thicken = true
 
 focus-follows-mouse = false
-macos-titlebar-style = tabs
+# Use the native macOS titlebar so tabs remain grouped reliably on macOS 27.
+# Titlebar changes apply to newly created windows after a config reload.
+macos-titlebar-style = native
+macos-titlebar-proxy-icon = hidden
 mouse-hide-while-typing = true
 cursor-style = block
 cursor-style-blink = false
-cursor-invert-fg-bg = true
+cursor-invert-fg-bg = false
 
-confirm-close-surface = false
+# Always ask before closing a split, tab, window, or quitting Ghostty.
+confirm-close-surface = always
+# Keep more history available for scrollback search (50 MB per surface, on demand).
+scrollback-limit = 50000000
+# Give accidental tab/window closes a longer Cmd+Z recovery window.
+undo-timeout = 10s
+
 window-decoration = true
-window-padding-x = 10
-window-padding-y = 10
+window-padding-x = 14
+window-padding-y = 12
 window-padding-balance = true
+unfocused-split-opacity = 0.9
 
 # keybindings
 keybind = cmd+s>r=reload_config
 keybind = cmd+s>x=close_surface
 keybind = cmd+s>n=new_window
+
+# search
+keybind = cmd+f=start_search
+keybind = cmd+g=navigate_search:next
+keybind = cmd+shift+g=navigate_search:previous
+keybind = cmd+shift+f=end_search
+# keybind = escape=end_search
+
 # tabs
 keybind = cmd+s>c=new_tab
 keybind = cmd+s>shift+l=next_tab

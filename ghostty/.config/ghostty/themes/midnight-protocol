@@ -1,0 +1,29 @@
+# Midnight Protocol
+# Nearly black glass with luminous turquoise and a warm amber focal point.
+background = #030707
+foreground = #d5e5df
+cursor-color = #ffc777
+cursor-text = #030707
+selection-background = #174b46
+selection-foreground = #f1fff9
+split-divider-color = #20524a
+
+# Normal colors: coral errors, jade success, amber warnings, glacier blue.
+palette = 0=#111c1b
+palette = 1=#f57881
+palette = 2=#78dba9
+palette = 3=#e8b86d
+palette = 4=#71b7e8
+palette = 5=#b7a0de
+palette = 6=#42ddc3
+palette = 7=#c4d5ce
+
+# Bright colors; muted text remains legible against the obsidian background.
+palette = 8=#718b83
+palette = 9=#ffa0a3
+palette = 10=#a0f0c4
+palette = 11=#ffda9e
+palette = 12=#a2d5ff
+palette = 13=#d5bdf8
+palette = 14=#88ffe3
+palette = 15=#effff7

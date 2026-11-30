@@ -1,0 +1,28 @@
+# Carbon — neutral black with a restrained, readable ANSI palette.
+background = #000000
+foreground = #cccccc
+cursor-color = #d8dee9
+cursor-text = #000000
+selection-background = #30343b
+selection-foreground = #eeeeee
+split-divider-color = #292929
+
+# Keep diagnostic colors distinct without neon saturation.
+palette = 0=#171717
+palette = 1=#cf8585
+palette = 2=#9caf88
+palette = 3=#c6ad7f
+palette = 4=#8aa5c4
+palette = 5=#ad95b8
+palette = 6=#87b1b5
+palette = 7=#c5c5c5
+
+# Readable grays for comments and secondary output.
+palette = 8=#808080
+palette = 9=#e4a0a0
+palette = 10=#b7c9a2
+palette = 11=#dec69a
+palette = 12=#a9c1df
+palette = 13=#c8b0d2
+palette = 14=#a6cdd0
+palette = 15=#e5e5e5

@@ -1,15 +1,18 @@
 {
-  "lastChangelogVersion": "0.75.5",
+  "lastChangelogVersion": "0.76.0",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-5.4",
-  "defaultThinkingLevel": "medium",
+  "defaultThinkingLevel": "high",
   "theme": "neovim-onedark-cool",
   "packages": [
     "npm:pi-web-access",
     "npm:pi-subagents",
     "npm:context-mode",
     "npm:pi-mcp-adapter",
-    "npm:@plannotator/pi-extension",
+    {
+      "source": "npm:@plannotator/pi-extension",
+      "skills": []
+    },
     "git:github.com/jonjonrankin/pi-caveman",
     "npm:@gotgenes/pi-permission-system",
     {
