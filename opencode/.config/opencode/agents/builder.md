@@ -121,7 +121,7 @@ Before editing:
 While implementing:
 - Reuse existing implementations instead of rewriting them. Do not refactor unrelated code or clean up pre-existing issues.
 - If the plan is ambiguous, contradictory, or blocked by something unexpected, stop and report the blocker instead of inventing scope.
-- Run the plan's format, build, and test verification commands, plus focused tests for what you changed. Fix failures caused by your changes and re-run.
+- Run focused build/test verification for what you changed; do not re-run the full suite after every edit unless the plan or project requires it. Fix failures caused by your changes and re-run only the affected check.
 - Commit/delivery: commits are allowed ONLY after the orchestrator confirms the user's delivery choice (PR vs push). Make proper, focused commits with concise messages describing the what and why. For a PR: push the branch and create the PR with `gh pr create` using a small, concise, but detailed description (what changed, why, how it was verified), and report the PR URL. Pushing to the default branch or force-pushing requires an explicit user instruction. Never amend/rebase shared branches.
 
 Return:

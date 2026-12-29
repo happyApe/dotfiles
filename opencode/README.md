@@ -45,6 +45,7 @@ The workflow preferences baked into the prompts:
 - **Web research**: proactive searching for new ideas, alternatives, projects, libraries, and current docs.
 - **Approval gates**: launching `builder` pops a permission prompt; each commit/push asks the user; orchestrator asks PR vs push and never pushes to the default branch or force-pushes unasked.
 - **Dead-code sweep**: reviewer can do a whole-repo review for dead code, unused exports, over-abstraction, and stale docs.
+- **Right-sized gates (token-saving)**: builder runs focused checks per phase; `preflight` + `reviewer` run once on the cumulative diff before commit/PR (not after every phase); fix loop is capped at 2 rounds on P0–P2 findings only; reviewer is skipped for docs/typos/format-only changes; researcher fan-out is capped (max 2 in parallel, concise reports).
 - **Karpathy guidelines** + `verification-planning` skills are loaded and followed.
 
 ## Requirements
@@ -109,9 +110,9 @@ Default sessions still start in built-in Build mode — the setup is opt-in per 
 2. Launches `researcher` subagents in parallel (codebase and web).
 3. Presents a phased plan and waits for your approval (also updates the living plan markdown).
 4. You approve → launching `builder` shows a permission prompt → builder implements the phase and runs checks.
-5. `reviewer` + `preflight` run in parallel; findings loop back to builder until clean.
-6. After each phase you choose: test live or continue.
-7. Before committing it asks PR vs push. PR gets a concise-but-detailed description via `gh pr create` and a reviewer pass on the diff.
+5. Builder runs focused checks for each phase; after each phase you choose: test live or continue.
+6. Before commit/PR (or when you ask), `preflight` + `reviewer` run once on the cumulative diff; P0–P2 findings go back to builder, max 2 rounds, re-checking only the affected failure.
+7. Before committing it asks PR vs push. PR gets a concise-but-detailed description via `gh pr create`; the single review pass covers the PR diff.
 
 ## Project-level example (`examples/boonie/`)
 
