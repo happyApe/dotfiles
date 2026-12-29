@@ -1,0 +1,3 @@
+# Docs and examples are repo-only; do not link them into $HOME.
+README\.md
+examples

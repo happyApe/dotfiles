@@ -202,7 +202,7 @@ setup_dotfiles() {
 	backup_configs
 
 	# Stow the configurations
-	configs=("zsh" "tmux" "starship" "ghostty" "git" "bash" "vim" "pi")
+	configs=("zsh" "tmux" "starship" "ghostty" "git" "bash" "vim" "pi" "opencode")
 
 	for config in "${configs[@]}"; do
 		if [ -d "$config" ]; then

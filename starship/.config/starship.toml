@@ -15,7 +15,8 @@ $line_break \
 $character
 """
 
-right_format = """$all"""
+# Keep the right prompt minimal: just the clock.
+right_format = "$time"
 
 palette = "catppuccin_mocha"
 

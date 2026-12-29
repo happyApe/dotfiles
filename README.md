@@ -57,6 +57,7 @@ stow --delete <dir>
 - `git/` – Global Git configuration templates.
 - `vim/` – Legacy Vim configuration.
 - `pi/` – Pi agent settings, custom skills/extensions config, themes, and package list.
+- `opencode/` – OpenCode V2 multi-agent orchestration setup (five agents, `/orchestrate` + `/solo` commands, skills, and a project-level example). See [`opencode/README.md`](opencode/README.md) for what's included and how to use or customize it.
 - `aerospace/`, `karabiner/`, `ohmyposh-themes/`, etc. – Additional app and tooling configs ready to stow.
 
 ## Neovim Notes
