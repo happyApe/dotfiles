@@ -16,6 +16,7 @@ opencode/
 │   │   └── preflight.md            # build/test verification (deepseek-v4.1-flash)
 │   ├── commands/
 │   │   ├── orchestrate.md          # /orchestrate <task> — turn orchestration on
+│   │   ├── ship.md                 # /ship <task> — generic workflow command (all projects)
 │   │   └── solo.md                 # /solo [task] — turn it off, back to Build
 │   └── skills/
 │       ├── karpathy-guidelines/    # behavioral guidelines (MIT, from Karpathy)
@@ -94,8 +95,9 @@ cp -R opencode/.config/opencode/commands ~/.config/opencode/
 
 OpenCode discovers commands and skills live — no restart needed (`/reload` forces a full reload).
 
-- **Turn orchestration on** in any session: `/orchestrate <task>`
+- **Turn orchestration on** in any session: `/orchestrate <task>` or `/ship <task>` (generic workflow command that reads the current project's docs and checks).
   Switches the session to the `orchestrator` agent; the session stays on it until you switch back.
+- **Boonie override**: the Boonie repo's `.opencode/commands/ship.md` replaces the generic `/ship` when your session is rooted there, adding Boonie docs, `boonie-checks`, and Boonie conventions.
 - **Turn it off**: `/solo` (or `/solo <task>` to run the next task directly on the normal Build agent).
 - **Manual switch**: `Shift+Tab` cycles agents, or the agent list keybind (default `<leader>a`) lets you pick `orchestrator` or `Build`.
 
